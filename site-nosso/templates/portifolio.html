@@ -3,28 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifolio</title>
-    <link rel="stylesheet" href="../static/portifolio.css">
+    <title>home NexoCore</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
 </head>
-<header class="topo">
-    <nav>
-        <a href="/">home</a>
-        <a href="/servicos">serviços</a>
-        <a href="/portifolio">portifolio</a>
-        <a href="/equipe">equipe</a>
-        <a href="/sobre">sobre-nos</a>
-        <a href="/contato">contato</a>
-    </nav>
-</header>
 <body>
-    <main class="portifolio">
-        <div class="conteudo portifolio">
-            <h1>Nosso Portifolio</h1>
-            <img src="../static/img/portifolio.png" alt="portifolio">
-            <img src="../static/img/background-portifolio.jpeg" alt="background-portifolio">
+    <header class="topo" id="topo">
+        <!-- Logo no canto superior esquerdo -->
+        <a href="/" class="logo-link">
+            <img src="{{ url_for('static', filename='img/logo-nexos-home.jpg') }}" alt="Logo NexoCore" class="logo-topo">
+        </a>
 
+        <nav>
+            <a href="/">home</a>
+            <a href="/servicos">serviços</a>
+            <a href="/portifolio">portifolio</a>
+            <a href="/equipe">equipe</a>
+            <a href="/sobre">sobre-nos</a>
+            <a href="/contato">contato</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <div class="hero-caixa">
+            <h1>Portifolio da NexoCore!</h1>
+            <h2>Conheça alguns dos projetos desenvolvidos pela NexoCore nos setores de saúde, logística e finanças.</h2>
+            <img src="../static/img/portifolio.png" alt="">
+            <h3>NexoMed: Plataforma hospitalar com prontuário eletrônico, agenda integrada e gráficos de sinais vitais em tempo real  |  NexoLog: Painel web corporativo para rastreamento de frotas, mapas interativos e otimização de rotas logísticas  |  NexoPay: Aplicativo mobile financeiro com conta digital, histórico de transações e acompanhamento de investimentos.</h3> 
+            <p>Somos uma empresa que busca ter o melhor serviço para cada cliente, oferecemos o melhor serviço para cada necessidade sua.</p>
+            <p>Conheça nossos serviços e portifolio.</p>
+
+            <!-- Logo abaixo do texto de boas-vindas -->
+         
         </div>
     </main>
     
+    <!-- RODAPÉ DA PÁGINA -->
+    <footer class="rodape">
+        <div class="rodape-grade">
+            <section>
+                <a href="/" class="rodape-logo">
+                    <span>Nexo<b>Core</b></span>
+                </a>
+                <p>Soluções tecnológicas sob medida para o seu negócio.</p>
+                <div class="redes">
+                    <a href="#">Instagram</a>
+                    <a href="#">WhatsApp</a>
+                </div>
+            </section>
+            <section>
+                <h3>Navegue</h3>
+                <ul>
+                    <li><a href="/">home</a></li>
+                    <li><a href="/servicos">servicos</a></li>
+                    <li><a href="/portifolio">portifolio</a></li>
+                    <li><a href="/equipe">equipe</a></li>
+                    <li><a href="/sobre">sobre-nos</a></li>
+                    <li><a href="/contato">contatos</a></li>
+                </ul>
+            </section>
+            <section>
+                <h3>Contato</h3>
+                <ul>
+                    <li>Rua Big Tech, 123 - Centro</li>
+                    <li>(00) 00000-0000</li>
+                    <li>contato@NexoCore.com</li>
+                    <li>Seg a Sáb, das 8h às 18h</li>
+                </ul>
+            </section>
+        </div>
+        <div class="rodape-base">
+            <div>
+                <span>&copy; 2026 NexoCore - Todos os direitos reservados</span>
+                <a href="#topo">Voltar ao topo</a>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
