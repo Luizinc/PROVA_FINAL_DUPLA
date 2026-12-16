@@ -1,35 +1,109 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>home loja NexoCore</title>
+    <title>Home - NexoCore</title>
     <link rel="stylesheet" href="/site-nosso/static/home.css">
 </head>
-<header class="topo">
-  <nav>
-        <a href="/">home</a>
-        <a href="/servicos">serviços</a>
-        <a href="/portifolio">portifolio</a>
-        <a href="/equipe">equipe</a>
-        <a href="/sobre">sobre-nos</a>
-        <a href="/contato">contato</a>
-    </nav>
-</header>
-  <main class="hero">
-        <div class="hero-caixa">
-            <h1>Bem-vindo(a) a NexoCore!</h1>
-            <p>Somos uma empresa que busca ter o melhor serviço para cada cliente.</p>
-            <p>Conheça nossos serviços e portifolio.</p>
+<body>
+    <header class="topo" id="topo">
+        <nav>
+            <a href="/">home</a>
+            <a href="/servicos">serviços</a>
+            <a href="/portifolio">portfólio</a>
+            <a href="/equipe">equipe</a>
+            <a href="/sobre">sobre-nós</a>
+            <a href="/contato">contato</a>
+        </nav>
+    </header>
 
-            <!-- Logo abaixo do texto de boas-vindas -->
-            <img src="{{ url_for('static', filename='img/logo-nexos-home.jpg') }}" alt="Logo Boas Vinda a NexosCore" class="logo-central">
+    <main class="hero">
+        <div class="hero-caixa">
+            <h1>Bem-vindo(a) à NexoCore!</h1>
+            <p>Somos uma empresa que busca ter o melhor serviço para cada cliente.</p>
+            <p>Conheça nossos serviços e portfólio.</p>
+
+            <!-- Logo SVG abaixo do texto de boas-vindas -->
+            <div class="logo-central">
+                <svg xmlns="http://w3.org" viewBox="0 0 460 110" width="320" height="76" role="img" aria-label="Logo NexoCore">
+                    <defs>
+                        <linearGradient id="cianoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#00F0FF" />
+                            <stop offset="100%" stop-color="#0099FF" />
+                        </linearGradient>
+                        <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                            <feGaussianBlur stdDeviation="2.5" result="blur" />
+                            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                        </filter>
+                    </defs>
+                    <g transform="translate(55, 55)" filter="url(#glow)">
+                        <g stroke="url(#cianoGrad)" stroke-width="2.5" stroke-linecap="round">
+                            <line x1="0" y1="0" x2="0" y2="-36" />
+                            <line x1="0" y1="0" x2="31" y2="-18" />
+                            <line x1="0" y1="0" x2="31" y2="18" />
+                            <line x1="0" y1="0" x2="0" y2="36" />
+                            <line x1="0" y1="0" x2="-31" y2="18" />
+                            <line x1="0" y1="0" x2="-31" y2="-18" />
+                            <polygon points="0,-36 31,-18 31,18 0,36 -31,18 -31,-18" fill="none" stroke-opacity="0.6" />
+                        </g>
+                        <circle cx="0" cy="-36" r="5" fill="#0B132B" stroke="#00F0FF" stroke-width="2.5" />
+                        <circle cx="31" cy="-18" r="5" fill="#0B132B" stroke="#00F0FF" stroke-width="2.5" />
+                        <circle cx="31" cy="18" r="5" fill="#0B132B" stroke="#00F0FF" stroke-width="2.5" />
+                        <circle cx="0" cy="36" r="5" fill="#0B132B" stroke="#00F0FF" stroke-width="2.5" />
+                        <circle cx="-31" cy="18" r="5" fill="#0B132B" stroke="#00F0FF" stroke-width="2.5" />
+                        <circle cx="-31" cy="-18" r="5" fill="#0B132B" stroke="#00F0FF" stroke-width="2.5" />
+                        <circle cx="0" cy="0" r="11" fill="#0B132B" stroke="url(#cianoGrad)" stroke-width="3" />
+                        <circle cx="0" cy="0" r="5" fill="#FFFFFF" />
+                    </g>
+                    <text x="112" y="68" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">
+                        <tspan fill="#FFFFFF">Nexo</tspan><tspan fill="url(#cianoGrad)">Core</tspan>
+                    </text>
+                </svg>
+            </div>
         </div>
     </main>
     
-    <h1>LOJA</h1>
-    <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla, fugiat voluptatem. Magni iusto, provident, dolorum maxime autem animi, esse fugiat dicta modi aperiam atque blanditiis quos sint dignissimos hic? Repellendus?</P>
-</main>
-    
+    <!-- RODAPÉ DA PÁGINA -->
+    <footer class="rodape">
+        <div class="rodape-grade">
+            <section>
+                <a href="/" class="rodape-logo">
+                    <span>Nexo<b>Core</b></span>
+                </a>
+                <p>Soluções tecnológicas sob medida para impulsionar o seu negócio.</p>
+                <div class="redes">
+                    <a href="#">Instagram</a>
+                    <a href="#">WhatsApp</a>
+                </div>
+            </section>
+            <section>
+                <h3>Navegue</h3>
+                <ul>
+                    <li><a href="/">home</a></li>
+                    <li><a href="/servicos">serviços</a></li>
+                    <li><a href="/portifolio">portfólio</a></li>
+                    <li><a href="/equipe">equipe</a></li>
+                    <li><a href="/sobre">sobre-nós</a></li>
+                    <li><a href="/contato">contato</a></li>
+                </ul>
+            </section>
+            <section>
+                <h3>Contato</h3>
+                <ul>
+                    <li>Rua Big Tech, 123 - Centro</li>
+                    <li>(00) 00000-0000</li>
+                    <li>contato@nexocore.com</li>
+                    <li>Seg a Sáb, das 8h às 18h</li>
+                </ul>
+            </section>
+        </div>
+        <div class="rodape-base">
+            <div>
+                <span>&copy; 2026 NexoCore - Todos os direitos reservados</span>
+                <a href="#topo">Voltar ao topo</a>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
