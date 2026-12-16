@@ -3,12 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>home NexoCore</title>
+    <title>Portfólio NexoCore</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
 </head>
 <body>
     <header class="topo" id="topo">
-        <!-- Logo no canto superior esquerdo -->
         <a href="/" class="logo-link">
             <img src="{{ url_for('static', filename='img/logo-nexos-home.jpg') }}" alt="Logo NexoCore" class="logo-topo">
         </a>
@@ -24,20 +23,41 @@
     </header>
 
     <main class="hero">
-        <div class="hero-caixa">
-            <h1>Portifolio da NexoCore!</h1>
-            <h2>Conheça alguns dos projetos desenvolvidos pela NexoCore nos setores de saúde, logística e finanças.</h2>
-            <img src="../static/img/portifolio.png" alt="">
-            <h3>NexoMed: Plataforma hospitalar com prontuário eletrônico, agenda integrada e gráficos de sinais vitais em tempo real  |  NexoLog: Painel web corporativo para rastreamento de frotas, mapas interativos e otimização de rotas logísticas  |  NexoPay: Aplicativo mobile financeiro com conta digital, histórico de transações e acompanhamento de investimentos.</h3> 
-            <p>Somos uma empresa que busca ter o melhor serviço para cada cliente, oferecemos o melhor serviço para cada necessidade sua.</p>
-            <p>Conheça nossos serviços e portifolio.</p>
+        <div class="hero-caixa" style="max-width: 1100px; width: 100%;">
+            <h1>Portfólio da NexoCore!</h1>
+            <h2 style="font-size: 1.2rem; font-weight: 400; color: #CBD5E1; margin-bottom: 10px;">
+                Conheça alguns dos projetos desenvolvidos pela NexoCore nos setores de saúde, logística e finanças.
+            </h2>
 
-            <!-- Logo abaixo do texto de boas-vindas -->
-         
+            <div style="width: 100%; max-width: 1000px; margin: 20px auto;">
+                
+                <div style="display: grid; grid-template-columns: 1fr 1.3fr 1fr; text-align: center; margin-bottom: -70px; position: relative; z-index: 10;">
+                    <div style="color: #00F0FF; font-size: 1.4rem; font-weight: 800;">NexoMed</div>
+                    <div style="color: #00F0FF; font-size: 1.4rem; font-weight: 800;">NexoLog</div>
+                    <div style="color: #00F0FF; font-size: 1.4rem; font-weight: 800;">NexoPay</div>
+                </div>
+
+                <img src="{{ url_for('static', filename='img/portifolio.png') }}" alt="Sistemas NexoMed, NexoLog e NexoPay" style="width: 100%; height: auto; display: block;">
+
+                <div style="display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: 20px; text-align: center; margin-top: 15px;">
+                    <div style="color: #CBD5E1; font-size: 0.95rem; line-height: 1.5;">
+                        Plataforma hospitalar com prontuário eletrônico, agenda integrada e gráficos de sinais vitais em tempo real.
+                    </div>
+                    <div style="color: #CBD5E1; font-size: 0.95rem; line-height: 1.5;">
+                        Painel web corporativo para rastreamento de frotas, mapas interativos e otimização de rotas logísticas.
+                    </div>
+                    <div style="color: #CBD5E1; font-size: 0.95rem; line-height: 1.5;">
+                        Aplicativo mobile financeiro com conta digital, histórico de transações e acompanhamento de investimentos.
+                    </div>
+                </div>
+
+            </div>
+
+            <p>Somos uma empresa que busca ter o melhor serviço para cada cliente, oferecemos o melhor serviço para cada necessidade sua.</p>
+            <p>Conheça nossos serviços e portfólio.</p>
         </div>
     </main>
     
-    <!-- RODAPÉ DA PÁGINA -->
     <footer class="rodape">
         <div class="rodape-grade">
             <section>
@@ -46,37 +66,4 @@
                 </a>
                 <p>Soluções tecnológicas sob medida para o seu negócio.</p>
                 <div class="redes">
-                    <a href="#">Instagram</a>
-                    <a href="#">WhatsApp</a>
-                </div>
-            </section>
-            <section>
-                <h3>Navegue</h3>
-                <ul>
-                    <li><a href="/">home</a></li>
-                    <li><a href="/servicos">servicos</a></li>
-                    <li><a href="/portifolio">portifolio</a></li>
-                    <li><a href="/equipe">equipe</a></li>
-                    <li><a href="/sobre">sobre-nos</a></li>
-                    <li><a href="/contato">contatos</a></li>
-                </ul>
-            </section>
-            <section>
-                <h3>Contato</h3>
-                <ul>
-                    <li>Rua Big Tech, 123 - Centro</li>
-                    <li>(00) 00000-0000</li>
-                    <li>contato@NexoCore.com</li>
-                    <li>Seg a Sáb, das 8h às 18h</li>
-                </ul>
-            </section>
-        </div>
-        <div class="rodape-base">
-            <div>
-                <span>&copy; 2026 NexoCore - Todos os direitos reservados</span>
-                <a href="#topo">Voltar ao topo</a>
-            </div>
-        </div>
-    </footer>
-</body>
-</html>
+                    <a href="#">Instagram
