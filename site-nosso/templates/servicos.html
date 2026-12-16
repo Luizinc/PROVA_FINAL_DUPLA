@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Serviços NexoCore</title>
+    <title>Serviços - NexoCore</title>
+    <link rel="icon" type="image/jpeg" href="{{ url_for('static', filename='img/logo-favicon.jpg') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='servicos.css') }}">
 </head>
 <body>
     <header class="topo" id="topo">
-        <!-- Logo no canto superior esquerdo -->
         <a href="/" class="logo-link">
             <img src="{{ url_for('static', filename='img/logo-nexos-home.jpg') }}" alt="Logo NexoCore" class="logo-topo">
         </a>
@@ -23,17 +23,39 @@
         </nav>
     </header>
 
-    <main class="hero">
-        <div class="hero-caixa">
-            <h1>Bem-vindo(a) a NexoCore!</h1>
-            <p>Somos uma empresa que busca ter o melhor serviço para cada cliente, oferecemos o melhor serviço para cada necessidade sua.</p>
-            <p>Conheça nossos serviços e portifolio.</p>
+    <main class="secao-servicos">
+        <div class="servicos-topo">
+            <h1>Nossos Serviços</h1>
+            <p>Soluções tecnológicas completas para transformar e escalar o seu negócio.</p>
+        </div>
 
-            <!-- Logo abaixo do texto de boas-vindas -->
-         
+        <div class="servicos-grade">
+            <article class="card-servico">
+                <img src="{{ url_for('static', filename='img/servico-web.jpg') }}" alt="Desenvolvimento Web" class="img-servico">
+                <h3>Desenvolvimento Web</h3>
+                <p>Criação de sites institucionais, landing pages e sistemas web modernos, rápidos e responsivos.</p>
+            </article>
+
+            <article class="card-servico">
+                <img src="{{ url_for('static', filename='img/servico-mobile.jpg') }}" alt="Aplicativos Mobile" class="img-servico">
+                <h3>Aplicativos Mobile</h3>
+                <p>Desenvolvimento de aplicativos para Android e iOS focados na melhor experiência do usuário.</p>
+            </article>
+
+            <article class="card-servico">
+                <img src="{{ url_for('static', filename='img/servico-automacao.jpg') }}" alt="Automação e Sistemas" class="img-servico">
+                <h3>Automação e Sistemas</h3>
+                <p>Integração de processos, APIs e softwares sob medida para aumentar a produtividade da sua equipe.</p>
+            </article>
+
+            <article class="card-servico">
+                <img src="{{ url_for('static', filename='img/servico-consultoria.jpg') }}" alt="Consultoria em TI" class="img-servico">
+                <h3>Consultoria em TI</h3>
+                <p>Análise de infraestrutura, segurança de dados e suporte estratégico para empresas em crescimento.</p>
+            </article>
         </div>
     </main>
-    
+
     <!-- RODAPÉ DA PÁGINA -->
     <footer class="rodape">
         <div class="rodape-grade">
@@ -41,7 +63,7 @@
                 <a href="/" class="rodape-logo">
                     <span>Nexo<b>Core</b></span>
                 </a>
-                <p>Soluções tecnológicas sob medida para o seu negócio.</p>
+                <p>Soluções tecnológicas sob medida para impulsionar o seu negócio.</p>
                 <div class="redes">
                     <a href="#">Instagram</a>
                     <a href="#">WhatsApp</a>

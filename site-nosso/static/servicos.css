@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #070B19;
+    color: #F8FAFC;
+    line-height: 1.6;
+}
+
+/* Cabeçalho: logo à esquerda e menu à direita */
+.topo {
+    background-color: #0B132B;
+    padding: 12px 40px;
+    border-bottom: 1px solid rgba(0, 240, 255, 0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo-topo {
+    height: 45px;
+    width: auto;
+    border-radius: 6px;
+    display: block;
+}
+
+.topo nav {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.topo nav a {
+    color: #E2E8F0;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.topo nav a:hover {
+    color: #00F0FF;
+}
+
+/* Seção Principal de Serviços */
+.secao-servicos {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px 80px;
+}
+
+.servicos-topo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.servicos-topo h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #00F0FF;
+    margin-bottom: 12px;
+}
+
+.servicos-topo p {
+    color: #94A3B8;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Grade de Cartões */
+.servicos-grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card-servico {
+    background-color: #0B132B;
+    border: 1px solid rgba(0, 240, 255, 0.15);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.card-servico:hover {
+    transform: translateY(-6px);
+    border-color: #00F0FF;
+    box-shadow: 0 10px 25px rgba(0, 240, 255, 0.12);
+}
+
+.img-servico {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 240, 255, 0.1);
+}
+
+.card-servico h3 {
+    color: #FFFFFF;
+    font-size: 1.25rem;
+    margin-top: 4px;
+}
+
+.card-servico p {
+    color: #94A3B8;
+    font-size: 0.95rem;
+    flex-grow: 1;
+}
+
+/* Botão de Ação do Cartão */
+.btn-servico {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 10px 16px;
+    background-color: transparent;
+    border: 1px solid #00F0FF;
+    color: #00F0FF;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-servico:hover {
+    background-color: #00F0FF;
+    color: #070B19;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #0B132B;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 50px 20px 20px;
+    color: #94A3B8;
+}
+
+.rodape-grade {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.rodape-logo {
+    font-size: 1.5rem;
+    color: #FFFFFF;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.rodape-logo b {
+    color: #00F0FF;
+}
+
+.rodape h3 {
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.rodape ul {
+    list-style: none;
+}
+
+.rodape ul li {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.rodape a {
+    color: #94A3B8;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.rodape a:hover {
+    color: #00F0FF;
+}
+
+.redes {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.rodape-base {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.85rem;
+}
+
+.rodape-base div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
