@@ -71,6 +71,14 @@ body {
     margin-bottom: 12px;
 }
 
+.contato-topo img {
+    max-width: 240px;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
 .contato-topo p {
     color: #94A3B8;
     font-size: 1.1rem;
