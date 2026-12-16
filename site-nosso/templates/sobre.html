@@ -3,9 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>D</title>
+    <title>Sobre Nós - NexoCore</title>
+    <link rel="icon" type="image/jpeg" href="{{ url_for('static', filename='img/logo-favicon.jpg') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='sobre.css') }}">
 </head>
 <body>
-    
+    <header class="topo" id="topo">
+        <a href="/" class="logo-link">
+            <img src="{{ url_for('static', filename='img/logo-nexos-home.jpg') }}" alt="Logo NexoCore" class="logo-topo">
+        </a>
+
+        <nav>
+            <a href="/">home</a>
+            <a href="/servicos">serviços</a>
+            <a href="/portifolio">portifolio</a>
+            <a href="/equipe">equipe</a>
+            <a href="/sobre">sobre-nos</a>
+            <a href="/contato">contato</a>
+        </nav>
+    </header>
+
+    <main class="secao-sobre">
+        <div class="sobre-topo">
+            <h1>Sobre a NexoCore</h1>
+            <p>Conectando ideias inovadoras ao núcleo da transformação digital.</p>
+        </div>
+
+        <section class="sobre-historia">
+            <div class="historia-texto">
+                <h2>Nossa História</h2>
+                <p>A <strong>NexoCore</strong> nasceu com o propósito de simplificar a tecnologia para empresas que buscam crescer com segurança, agilidade e inovação. Acreditamos que cada negócio possui desafios únicos que exigem soluções digitais sob medida.</p>
+                <p>Com uma equipe apaixonada por desenvolvimento e arquitetura de sistemas, transformamos processos complexos em plataformas intuitivas, modernas e escaláveis.</p>
+            </div>
+            <div class="historia-imagem">
+                <img src="{{ url_for('static', filename='img/logo-nexos-home.jpg') }}" alt="NexoCore Tecnologia">
+            </div>
+        </section>
+
+        <!-- Pilares: Missão, Visão e Valores -->
+        <section class="sobre-pilares">
+            <article class="card-pilar">
+                <h3>Missão</h3>
+                <p>Entregar soluções tecnológicas eficientes e personalizadas que impulsionem os resultados e a produtividade dos nossos clientes.</p>
+            </article>
+
+            <article class="card-pilar">
+                <h3>Visão</h3>
+                <p>Ser referência nacional em desenvolvimento de software, inovação digital e excelência no atendimento corporativo.</p>
+            </article>
+
+            <article class="card-pilar">
+                <h3>Valores</h3>
+                <p>Transparência, compromisso com a qualidade, inovação contínua, ética profissional e foco total na experiência do cliente.</p>
+            </article>
+        </section>
+    </main>
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <footer class="rodape">
+        <div class="rodape-grade">
+            <section>
+                <a href="/" class="rodape-logo">
+                    <span>Nexo<b>Core</b></span>
+                </a>
+                <p>Soluções tecnológicas sob medida para impulsionar o seu negócio.</p>
+                <div class="redes">
+                    <a href="#">Instagram</a>
+                    <a href="#">WhatsApp</a>
+                </div>
+            </section>
+            <section>
+                <h3>Navegue</h3>
+                <ul>
+                    <li><a href="/">home</a></li>
+                    <li><a href="/servicos">servicos</a></li>
+                    <li><a href="/portifolio">portifolio</a></li>
+                    <li><a href="/equipe">equipe</a></li>
+                    <li><a href="/sobre">sobre-nos</a></li>
+                    <li><a href="/contato">contatos</a></li>
+                </ul>
+            </section>
+            <section>
+                <h3>Contato</h3>
+                <ul>
+                    <li>Rua Big Tech, 123 - Centro</li>
+                    <li>(00) 00000-0000</li>
+                    <li>contato@NexoCore.com</li>
+                    <li>Seg a Sáb, das 8h às 18h</li>
+                </ul>
+            </section>
+        </div>
+        <div class="rodape-base">
+            <div>
+                <span>&copy; 2026 NexoCore - Todos os direitos reservados</span>
+                <a href="#topo">Voltar ao topo</a>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
