@@ -1,0 +1,6 @@
+.body-index img {
+    display: block;
+    max-width: 50%;
+    height: auto;
+    margin: 20px auto;
+}
