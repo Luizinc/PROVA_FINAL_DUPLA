@@ -4,7 +4,98 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfólio NexoCore</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}?v=3">
+    <style>
+        /* Garante o alinhamento vertical da página independente do cache do CSS externo */
+        main.hero {
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: center !important;
+            justify-content: center !important;
+            text-align: center !important;
+            padding: 50px 20px !important;
+        }
+
+        main.hero .hero-caixa {
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: center !important;
+            width: 100% !important;
+            max-width: 1100px !important;
+            gap: 16px !important;
+        }
+
+        .titulo-principal {
+            font-size: 2.6rem;
+            font-weight: 800;
+            color: #00F0FF;
+            margin: 0;
+        }
+
+        .subtitulo-principal {
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: #CBD5E1;
+            max-width: 750px;
+            margin: 0 auto 25px auto;
+        }
+
+        /* Grade do Portfólio alinhada aos 3 aparelhos */
+        .portfolio-grade {
+            width: 100%;
+            max-width: 1000px;
+            margin: 10px auto 30px auto;
+            display: grid;
+            grid-template-columns: 1fr 1.35fr 1fr;
+            gap: 10px 20px;
+            align-items: end;
+            text-align: center;
+        }
+
+        .portfolio-titulo {
+            color: #00F0FF;
+            font-size: 1.45rem;
+            font-weight: 800;
+            margin-bottom: -15px; /* Aproxima o nome do topo de cada aparelho */
+            position: relative;
+            z-index: 2;
+        }
+
+        .portfolio-imagem {
+            grid-column: 1 / -1;
+        }
+
+        .portfolio-imagem img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .portfolio-desc {
+            color: #CBD5E1;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            align-self: start;
+            padding: 0 8px;
+        }
+
+        .texto-rodape-hero {
+            font-size: 1.05rem;
+            color: #94A3B8;
+            max-width: 750px;
+            margin: 4px auto;
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-grade {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            .portfolio-titulo {
+                margin-bottom: 0;
+            }
+        }
+    </style>
 </head>
 <body>
     <header class="topo" id="topo">
@@ -23,42 +114,45 @@
     </header>
 
     <main class="hero">
-        <div class="hero-caixa" style="max-width: 1100px; width: 100%;">
-            <h1>Portfólio da NexoCore!</h1>
-            <h2 style="font-size: 1.2rem; font-weight: 400; color: #CBD5E1; margin-bottom: 10px;">
+        <div class="hero-caixa">
+            <!-- Título em ciano e subtítulo em branco juntos no topo -->
+            <h1 class="titulo-principal">Portfólio da NexoCore!</h1>
+            <h2 class="subtitulo-principal">
                 Conheça alguns dos projetos desenvolvidos pela NexoCore nos setores de saúde, logística e finanças.
             </h2>
 
-            <div style="width: 100%; max-width: 1000px; margin: 20px auto;">
-                
-                <div style="display: grid; grid-template-columns: 1fr 1.3fr 1fr; text-align: center; margin-bottom: -70px; position: relative; z-index: 10;">
-                    <div style="color: #00F0FF; font-size: 1.4rem; font-weight: 800;">NexoMed</div>
-                    <div style="color: #00F0FF; font-size: 1.4rem; font-weight: 800;">NexoLog</div>
-                    <div style="color: #00F0FF; font-size: 1.4rem; font-weight: 800;">NexoPay</div>
+            <!-- Nomes acima de cada aparelho, imagem no meio, descrições abaixo -->
+            <div class="portfolio-grade">
+                <div class="portfolio-titulo">NexoMed</div>
+                <div class="portfolio-titulo">NexoLog</div>
+                <div class="portfolio-titulo">NexoPay</div>
+
+                <div class="portfolio-imagem">
+                    <img src="{{ url_for('static', filename='img/portifolio.png') }}" alt="Sistemas NexoMed, NexoLog e NexoPay">
                 </div>
 
-                <img src="{{ url_for('static', filename='img/portifolio.png') }}" alt="Sistemas NexoMed, NexoLog e NexoPay" style="width: 100%; height: auto; display: block;">
-
-                <div style="display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: 20px; text-align: center; margin-top: 15px;">
-                    <div style="color: #CBD5E1; font-size: 0.95rem; line-height: 1.5;">
-                        Plataforma hospitalar com prontuário eletrônico, agenda integrada e gráficos de sinais vitais em tempo real.
-                    </div>
-                    <div style="color: #CBD5E1; font-size: 0.95rem; line-height: 1.5;">
-                        Painel web corporativo para rastreamento de frotas, mapas interativos e otimização de rotas logísticas.
-                    </div>
-                    <div style="color: #CBD5E1; font-size: 0.95rem; line-height: 1.5;">
-                        Aplicativo mobile financeiro com conta digital, histórico de transações e acompanhamento de investimentos.
-                    </div>
+                <div class="portfolio-desc">
+                    Plataforma hospitalar com prontuário eletrônico, agenda integrada e gráficos de sinais vitais em tempo real.
                 </div>
-
+                <div class="portfolio-desc">
+                    Painel web corporativo para rastreamento de frotas, mapas interativos e otimização de rotas logísticas.
+                </div>
+                <div class="portfolio-desc">
+                    Aplicativo mobile financeiro com conta digital, histórico de transações e acompanhamento de investimentos.
+                </div>
             </div>
 
-            <p>Somos uma empresa que busca ter o melhor serviço para cada cliente, oferecemos o melhor serviço para cada necessidade sua.</p>
-            <p>Conheça nossos serviços e portfólio.</p>
+            <!-- Textos finais abaixo do portfólio -->
+            <p class="texto-rodape-hero">
+                Somos uma empresa que busca ter o melhor serviço para cada cliente, oferecemos o melhor serviço para cada necessidade sua.
+            </p>
+            <p class="texto-rodape-hero">
+                Conheça nossos serviços e portfólio.
+            </p>
         </div>
     </main>
     
-     <footer class="rodape">
+    <footer class="rodape">
         <div class="rodape-grade">
             <section>
                 <a href="/" class="rodape-logo">

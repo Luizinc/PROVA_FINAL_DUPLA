@@ -1,55 +1,147 @@
-/* Ajuste de largura exclusivo para a página de portfólio */
-.portfolio-container {
-    max-width: 1100px;
-    width: 100%;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 }
 
-.portfolio-container h2 {
-    font-size: 1.2rem;
-    font-weight: 400;
-    color: #CBD5E1;
-    margin-bottom: 15px;
+body {
+    background-color: #070B19;
+    color: #F8FAFC;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
-/* Grade de 3 colunas (Esquerda, Centro, Direita) */
-.portfolio-grade {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px 25px;
-    margin: 20px 0;
+/* Cabeçalho */
+.topo {
+    background-color: #0B132B;
+    padding: 12px 40px;
+    border-bottom: 1px solid rgba(0, 240, 255, 0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo-topo {
+    height: 45px;
+    width: auto;
+    border-radius: 6px;
+    display: block;
+}
+
+.topo nav {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.topo nav a {
+    color: #E2E8F0;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.topo nav a:hover {
+    color: #00F0FF;
+}
+
+/* Área Principal */
+.hero {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     text-align: center;
+    padding: 50px 20px;
+    background: radial-gradient(circle at center, #0F1C3F 0%, #070B19 75%);
 }
 
-/* Nomes em cima de cada aparelho */
-.item-titulo {
-    font-size: 1.4rem;
+.hero-caixa {
+    max-width: 700px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.hero-portfolio {
+    max-width: 1100px;
+}
+
+.hero-caixa h1 {
+    font-size: 2.6rem;
     font-weight: 800;
     color: #00F0FF;
 }
 
-/* Imagem ocupando as 3 colunas no centro */
-.item-imagem {
-    grid-column: 1 / -1;
-    display: flex;
-    justify-content: center;
+.subtitulo-portfolio {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #CBD5E1;
+    margin-bottom: 10px;
 }
 
-.item-imagem img {
-    width: 100%;
-    max-width: 950px;
-    height: auto;
-    border-radius: 12px;
-}
-
-/* Explicações embaixo de cada aparelho */
-.item-desc {
-    font-size: 0.95rem;
+.hero-caixa p {
+    font-size: 1.05rem;
     color: #94A3B8;
-    line-height: 1.5;
-    padding: 0 10px;
+    max-width: 750px;
 }
 
+/* Grade do Portfólio */
+.portfolio-grade {
+    width: 100%;
+    max-width: 1000px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 1fr 1.3fr 1fr;
+    gap: 15px 20px;
+    align-items: start;
+    text-align: center;
+}
+
+.portfolio-titulo {
+    color: #00F0FF;
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.portfolio-imagem {
+    grid-column: 1 / -1;
+}
+
+.portfolio-imagem img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.portfolio-desc {
+    color: #CBD5E1;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Estilo da foto da equipe (para não quebrar a outra página) */
+.img-equipe {
+    width: 420px;
+    max-width: 100%;
+    height: auto;
+    margin-top: 10px;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 240, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
 
 /* Rodapé */
 .rodape {
@@ -125,4 +217,25 @@
     align-items: center;
     flex-wrap: wrap;
     gap: 10px;
+}
+
+/* Responsividade para celular */
+@media (max-width: 768px) {
+    .topo {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .topo nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-caixa h1 {
+        font-size: 2rem;
+    }
+
+    .portfolio-grade {
+        grid-template-columns: 1fr;
+    }
 }
