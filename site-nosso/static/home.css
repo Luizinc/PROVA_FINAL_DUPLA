@@ -1,0 +1,162 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #070B19;
+    color: #F8FAFC;
+    line-height: 1.6;
+}
+
+/* Menu Superior */
+.topo {
+    background-color: #0B132B;
+    padding: 18px 40px;
+    border-bottom: 1px solid rgba(0, 240, 255, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.topo nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.topo nav a {
+    color: #E2E8F0;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.topo nav a:hover {
+    color: #00F0FF;
+}
+
+/* Seção Principal (Hero) */
+.hero {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: radial-gradient(circle at center, #0F1C3F 0%, #070B19 75%);
+}
+
+.hero-caixa {
+    max-width: 720px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.hero-caixa h1 {
+    font-size: 2.6rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #FFFFFF, #00F0FF);
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-caixa p {
+    font-size: 1.1rem;
+    color: #94A3B8;
+}
+
+/* Controle de tamanho da Logo */
+.logo-central {
+    margin-top: 25px;
+    max-width: 340px;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #0B132B;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 50px 20px 20px;
+    color: #94A3B8;
+}
+
+.rodape-grade {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.rodape-logo {
+    font-size: 1.5rem;
+    color: #FFFFFF;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.rodape-logo b {
+    color: #00F0FF;
+}
+
+.rodape h3 {
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.rodape ul {
+    list-style: none;
+}
+
+.rodape ul li {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.rodape a {
+    color: #94A3B8;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.rodape a:hover {
+    color: #00F0FF;
+}
+
+.redes {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+/* Barra inferior do rodapé */
+.rodape-base {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.85rem;
+}
+
+.rodape-base div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
