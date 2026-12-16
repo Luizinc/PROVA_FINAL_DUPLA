@@ -1,0 +1,276 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #070B19;
+    color: #F8FAFC;
+    line-height: 1.6;
+}
+
+/* Cabeçalho: logo à esquerda e menu à direita */
+.topo {
+    background-color: #0B132B;
+    padding: 12px 40px;
+    border-bottom: 1px solid rgba(0, 240, 255, 0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo-topo {
+    height: 45px;
+    width: auto;
+    border-radius: 6px;
+    display: block;
+}
+
+.topo nav {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.topo nav a {
+    color: #E2E8F0;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.topo nav a:hover {
+    color: #00F0FF;
+}
+
+/* Seção Principal Contato */
+.secao-contato {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px 80px;
+}
+
+.contato-topo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contato-topo h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #00F0FF;
+    margin-bottom: 12px;
+}
+
+.contato-topo p {
+    color: #94A3B8;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Grade de 2 colunas (Informações + Formulário) */
+.contato-grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+    align-items: start;
+}
+
+/* Coluna Esquerda: Informações */
+.contato-info {
+    background-color: #0B132B;
+    border: 1px solid rgba(0, 240, 255, 0.15);
+    border-radius: 14px;
+    padding: 35px 30px;
+}
+
+.contato-info h2 {
+    color: #FFFFFF;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.contato-info > p {
+    color: #94A3B8;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+}
+
+.info-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.info-item {
+    border-left: 3px solid #00F0FF;
+    padding-left: 14px;
+}
+
+.info-item h3 {
+    color: #00F0FF;
+    font-size: 1rem;
+    margin-bottom: 3px;
+}
+
+.info-item p {
+    color: #E2E8F0;
+    font-size: 0.95rem;
+}
+
+/* Coluna Direita: Formulário */
+.contato-form-caixa {
+    background-color: #0B132B;
+    border: 1px solid rgba(0, 240, 255, 0.15);
+    border-radius: 14px;
+    padding: 35px 30px;
+}
+
+.contato-form-caixa h2 {
+    color: #FFFFFF;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo label {
+    color: #E2E8F0;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.campo input,
+.campo textarea {
+    background-color: #070B19;
+    border: 1px solid rgba(0, 240, 255, 0.25);
+    border-radius: 8px;
+    padding: 12px 14px;
+    color: #FFFFFF;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    border-color: #00F0FF;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.btn-enviar {
+    margin-top: 8px;
+    padding: 13px 20px;
+    background-color: #00F0FF;
+    color: #070B19;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.3s, transform 0.2s;
+}
+
+.btn-enviar:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #0B132B;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 50px 20px 20px;
+    color: #94A3B8;
+}
+
+.rodape-grade {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.rodape-logo {
+    font-size: 1.5rem;
+    color: #FFFFFF;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.rodape-logo b {
+    color: #00F0FF;
+}
+
+.rodape h3 {
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.rodape ul {
+    list-style: none;
+}
+
+.rodape ul li {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.rodape a {
+    color: #94A3B8;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.rodape a:hover {
+    color: #00F0FF;
+}
+
+.redes {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.rodape-base {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.85rem;
+}
+
+.rodape-base div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}

@@ -126,7 +126,6 @@ body {
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
 }
 
-/* Grade de Missão, Visão e Valores */
 .sobre-pilares {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -158,7 +157,7 @@ body {
     font-size: 0.95rem;
 }
 
-/* Rodapé */
+
 .rodape {
     background-color: #0B132B;
     border-top: 1px solid rgba(255, 255, 255, 0.08);

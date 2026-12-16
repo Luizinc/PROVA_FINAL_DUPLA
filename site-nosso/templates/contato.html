@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - NexoCore</title>
+    <link rel="icon" type="image/jpeg" href="{{ url_for('static', filename='img/logo-favicon.jpg') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='contatos.css') }}">
+
+</head>
+<body>
+
+    <header class="topo" id="topo">
+        <a href="/" class="logo-link">
+            <img src="{{ url_for('static', filename='img/logo-nexos-home.jpg') }}" alt="Logo NexoCore" class="logo-topo">
+        </a>
+
+        <nav>
+            <a href="/">home</a>
+            <a href="/servicos">serviços</a>
+            <a href="/portifolio">portifolio</a>
+            <a href="/equipe">equipe</a>
+            <a href="/sobre">sobre-nos</a>
+            <a href="/contato">contato</a>
+        </nav>
+    </header>
+
+    <main class="secao-contato">
+        <div class="contato-topo">
+            <h1>Fale Conosco</h1>
+            <p>Tire suas dúvidas, solicite um orçamento ou agende uma conversa com os especialistas da NexoCore.</p>
+        </div>
+
+        <div class="contato-grade">
+            <section class="contato-info">
+                <h2>Nossos Canais</h2>
+                <p>Escolha o canal de sua preferência ou preencha o formulário ao lado para retornarmos o mais rápido possível.</p>
+
+                <div class="info-lista">
+                    <div class="info-item">
+                        <h3>Localização</h3>
+                        <p>Rua Big Tech, 123 - Centro</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Telefone e WhatsApp</h3>
+                        <p>(00) 00000-0000</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>E-mail Corporativo</h3>
+                        <p>contato@NexoCore.com</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Horário de Atendimento</h3>
+                        <p>Segunda a Sábado, das 8h às 18h</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contato-form-caixa">
+                <h2>Envie sua Mensagem</h2>
+
+                <form action="/contato" method="POST" class="form-contato">
+                    <div class="campo">
+                        <label for="nome">Seu Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Nome completo" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Seu E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="nome@empresa.com" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefone">Telefone / WhatsApp</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                    </div>
+
+                    <div class="campo">
+                        <label for="assunto">Serviço de Interesse</label>
+                        <input type="text" id="assunto" name="assunto" placeholder="Ex: Site, App Mobile, Automação..." required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensagem">Detalhes do Projeto</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte brevemente sobre o que você precisa..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-enviar">Enviar Solicitação</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <div class="rodape-grade">
+            <section>
+                <a href="/" class="rodape-logo">
+                    <span>Nexo<b>Core</b></span>
+                </a>
+                <p>Soluções tecnológicas sob medida para impulsionar o seu negócio.</p>
+                <div class="redes">
+                    <a href="#">Instagram</a>
+                    <a href="#">WhatsApp</a>
+                </div>
+            </section>
+
+            <section>
+                <h3>Navegue</h3>
+                <ul>
+                    <li><a href="/">home</a></li>
+                    <li><a href="/servicos">servicos</a></li>
+                    <li><a href="/portifolio">portifolio</a></li>
+                    <li><a href="/equipe">equipe</a></li>
+                    <li><a href="/sobre">sobre-nos</a></li>
+                    <li><a href="/contato">contatos</a></li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Contato</h3>
+                <ul>
+                    <li>Rua Big Tech, 123 - Centro</li>
+                    <li>(00) 00000-0000</li>
+                    <li>contato@NexoCore.com</li>
+                    <li>Seg a Sáb, das 8h às 18h</li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="rodape-base">
+            <div>
+                <span>&copy; 2026 NexoCore - Todos os direitos reservados</span>
+                <a href="#topo">Voltar ao topo</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
